@@ -1,0 +1,8 @@
+# Pre-scaled Q1.15 highpass coefficients for DFII-T hardware.
+# scaling factor S=2.087081489980; hardware must use a0=0.479137975590 (3D54) in feedback.
+a0=15700 (3D54)
+b0=15604 (3CF4)
+b1=-31208 (8618)
+b2=15604 (3CF4)
+a1=-31207 (8619)
+a2=15508 (3C94)

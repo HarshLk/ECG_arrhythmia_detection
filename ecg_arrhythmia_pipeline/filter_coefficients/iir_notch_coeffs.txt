@@ -1,0 +1,17 @@
+# Pre-scaled Q1.15 notch coefficients for DFII-T hardware.
+# 50Hz scaling factor S=1.349853980342; hardware must use a0=0.740820869934 (5ED3) in feedback.
+50Hz
+a0=24275 (5ED3)
+b0=24275 (5ED3)
+b1=-31208 (8618)
+b2=24275 (5ED3)
+a1=-30583 (8889)
+a2=23314 (5B12)
+# 60Hz scaling factor S=1.050000000000; hardware must use a0=0.952380952381 (79E8) in feedback.
+60Hz
+a0=31208 (79E8)
+b0=31208 (79E8)
+b1=-31208 (8618)
+b2=31208 (79E8)
+a1=-30583 (8889)
+a2=29972 (7514)

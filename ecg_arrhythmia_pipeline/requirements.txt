@@ -1,0 +1,8 @@
+wfdb
+numpy
+scipy
+matplotlib
+tensorflow
+keras
+scikit-learn
+tflite-runtime

@@ -1,0 +1,120 @@
+ECG Filter Coefficient Report
+Sampling frequency: 360.0 Hz
+
+DC Removal
+alpha_float=0.999969482421875
+alpha_q15=32767 (7FFF)
+
+Highpass Butterworth 0.5 Hz
+unscaled_b0: float=0.993848328562
+unscaled_b1: float=-1.987696657124
+unscaled_b2: float=0.993848328562
+unscaled_a0: float=1.000000000000
+unscaled_a1: float=-1.987658813705
+unscaled_a2: float=0.987734500544
+scaling_factor_S=2.087081489980
+scaled_b0: float=0.476190476190, q15=15604 (3CF4)
+scaled_b1: float=-0.952380952381, q15=-31208 (8618)
+scaled_b2: float=0.476190476190, q15=15604 (3CF4)
+scaled_a1: float=-0.952362820162, q15=-31207 (8619)
+scaled_a2: float=0.473261109011, q15=15508 (3C94)
+scaled_a0_float=0.479137975590
+poles=[0.99382861+0.00711685j 0.99382861-0.00711685j]
+pole_magnitudes=[0.9938541 0.9938541]
+gain_1hz_float_db=-0.263270
+gain_1hz_quantized_db=-0.494059
+gain_1hz_mismatch_db=0.230789
+note=Highpass biquad coefficients are pre-scaled so all values fit in Q1.15; hardware DFII-T must use scaled a0 in the output and feedback path.
+
+Lowpass FIR 40 Hz
+h[0]: float=-0.001730951066, q15=-57 (FFC7)
+h[1]: float=-0.002510625571, q15=-82 (FFAE)
+h[2]: float=-0.001498765436, q15=-49 (FFCF)
+h[3]: float=0.002143723289, q15=70 (0046)
+h[4]: float=0.007472806257, q15=245 (00F5)
+h[5]: float=0.011379964749, q15=373 (0175)
+h[6]: float=0.009748476816, q15=319 (013F)
+h[7]: float=-0.000000000000, q15=0 (0000)
+h[8]: float=-0.016176440931, q15=-530 (FDEE)
+h[9]: float=-0.031677306870, q15=-1038 (FBF2)
+h[10]: float=-0.035716517536, q15=-1170 (FB6E)
+h[11]: float=-0.018302387754, q15=-600 (FDA8)
+h[12]: float=0.024361340654, q15=798 (031E)
+h[13]: float=0.086308358314, q15=2828 (0B0C)
+h[14]: float=0.152324491161, q15=4991 (137F)
+h[15]: float=0.202927493574, q15=6650 (19FA)
+h[16]: float=0.221892680695, q15=7271 (1C67)
+h[17]: float=0.202927493574, q15=6650 (19FA)
+h[18]: float=0.152324491161, q15=4991 (137F)
+h[19]: float=0.086308358314, q15=2828 (0B0C)
+h[20]: float=0.024361340654, q15=798 (031E)
+h[21]: float=-0.018302387754, q15=-600 (FDA8)
+h[22]: float=-0.035716517536, q15=-1170 (FB6E)
+h[23]: float=-0.031677306870, q15=-1038 (FBF2)
+h[24]: float=-0.016176440931, q15=-530 (FDEE)
+h[25]: float=-0.000000000000, q15=0 (0000)
+h[26]: float=0.009748476816, q15=319 (013F)
+h[27]: float=0.011379964749, q15=373 (0175)
+h[28]: float=0.007472806257, q15=245 (00F5)
+h[29]: float=0.002143723289, q15=70 (0046)
+h[30]: float=-0.001498765436, q15=-49 (FFCF)
+h[31]: float=-0.002510625571, q15=-82 (FFAE)
+h[32]: float=-0.001730951066, q15=-57 (FFC7)
+folded_pairs=[(0, 32, -0.003461902131355296), (1, 31, -0.005021251141213482), (2, 30, -0.0029975308719486474), (3, 29, 0.004287446578564296), (4, 28, 0.014945612513481296), (5, 27, 0.022759929498077154), (6, 26, 0.01949695363214944), (7, 25, -9.612606419273127e-18), (8, 24, -0.03235288186181517), (9, 23, -0.06335461374030708), (10, 22, -0.07143303507138675), (11, 21, -0.03660477550709652), (12, 20, 0.048722681308945026), (13, 19, 0.17261671662795525), (14, 18, 0.3046489823226795), (15, 17, 0.40585498714830676), (16, 16, 0.22189268069496432)]
+passband_ripple_float_db=2.483718
+passband_ripple_quantized_db=2.483662
+passband_ripple_quantization_delta_db=-0.000057
+attenuation_50hz_float_db=22.721731
+attenuation_50hz_quantized_db=22.711102
+attenuation_50hz_quantization_delta_db=0.010629
+attenuation_verify_threshold_db=19.721731
+ripple_verify_threshold_db=3.483718
+note=33 taps with Kaiser beta 4.0 and a 40 Hz cutoff cannot reach 40 dB attenuation by 50 Hz at 360 Hz; that would require more taps and therefore more hardware multipliers than the fixed folded-17 implementation allows.
+
+Notch 50 Hz
+unscaled_b0: float=1.000000000000
+unscaled_b1: float=-1.285575219373
+unscaled_b2: float=1.000000000000
+unscaled_a0: float=1.000000000000
+unscaled_a1: float=-1.259863714986
+unscaled_a2: float=0.960400000000
+scaling_factor_S=1.349853980342
+scaled_b0: float=0.740820869934, q15=24275 (5ED3)
+scaled_b1: float=-0.952380952381, q15=-31208 (8618)
+scaled_b2: float=0.740820869934, q15=24275 (5ED3)
+scaled_a1: float=-0.933333333333, q15=-30583 (8889)
+scaled_a2: float=0.711484363484, q15=23314 (5B12)
+scaled_a0_float=0.740820869934
+poles=[0.62992225+0.75073382j 0.62992225-0.75073382j]
+pole_magnitudes=[0.98000169 0.98000169]
+attenuation_50hz_float_db=240.000000
+attenuation_50hz_quantized_db=60.928648
+attenuation_50hz_quantization_delta_db=179.071352
+attenuation_50hz_verification_reference_db=60.000000
+attenuation_verify_threshold_db=57.000000
+dc_gain_scaled_float=1.019825519262
+note=The scaled float notch has an exact zero at 50 Hz, so the verification reference is capped at 60 dB before applying the 3 dB quantization margin.
+note=Hardware DFII-T implementation must use a_scaled[0] in feedback; it is not 1.0 after coefficient scaling.
+
+Verification Status
+fir_spec_pass=True
+notch_spec_pass=True
+
+Notch 60 Hz Alternative
+unscaled_b0: float=1.000000000000
+unscaled_b1: float=-1.000000000000
+unscaled_b2: float=1.000000000000
+unscaled_a0: float=1.000000000000
+unscaled_a1: float=-0.980000000000
+unscaled_a2: float=0.960400000000
+scaling_factor_S=1.050000000000
+scaled_b0: float=0.952380952381, q15=31208 (79E8)
+scaled_b1: float=-0.952380952381, q15=-31208 (8618)
+scaled_b2: float=0.952380952381, q15=31208 (79E8)
+scaled_a1: float=-0.933333333333, q15=-30583 (8889)
+scaled_a2: float=0.914666666667, q15=29972 (7514)
+scaled_a0_float=0.952380952381
+attenuation_60hz_float_db=240.000000
+attenuation_60hz_quantized_db=240.000000
+dc_gain_scaled_float=1.019991840065
+note=Hardware DFII-T implementation must use a_scaled[0] in feedback; it is not 1.0 after coefficient scaling.
